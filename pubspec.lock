@@ -747,10 +747,11 @@ packages:
   sentient_ui:
     dependency: "direct main"
     description:
-      path: "packages/sentient_ui"
-      relative: true
-    source: path
-    version: "1.0.0"
+      name: sentient_ui
+      sha256: "6a6687c012cd98cf629769e9ee1e22c34224dc851356b6fce87812c3394e2a8d"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.2"
   shared_preferences:
     dependency: "direct main"
     description:

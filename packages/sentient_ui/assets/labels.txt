@@ -1,7 +1,0 @@
-happy
-sad
-angry
-fear
-surprise
-neutral
-disgust
